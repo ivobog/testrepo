@@ -1,2 +1,2 @@
 # testrepo
-coursera course
+coursera course hands on lab
