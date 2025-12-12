@@ -1,0 +1,100 @@
+IBM DevOps and Software Engineering Professional Certificate		-		6 months at 10 hours a week
+
+IBM Data Engineering Professional Certificate		-		6 months at 10 hours a week
+
+IBM Java Developer Professional Certificate			-		3 months to complete at 10 hours a week
+
+Building Cloud Computing Solutions at Scale Specialization		-		3 months to complete at 10 hours a week
+
+Software Architecture for Big Data Specialization (UC San Diego)		-		3 months to complete at 10 hours a week
+
+IBM AI Developer Professional Certificate		-		3 months at 8 hours a week 
+
+AI Agent Developer Specialization (Vanderbilt University)		-		2 months to complete at 10 hours a week
+
+JavaScript Programming with React, Node & MongoDB Specialization		-		2 months to complete at 10 hours a week
+
+Building AI Agents and Agentic Workflows Specialization		-		1 month to complete at 10 hours a week
+
+Machine Learning in Production (DeepLearning.AI)		-		1 week at 10 hours a week
+
+Software Design and Architecture Specialization (University of Alberta)		-	1 month to complete at 10 hours a week
+
+Microservices Architecture: Design Patterns & Principles (Packt)		-		1 month to complete at 10 hours a week
+
+Solidity Mastery: Foundations to Advanced Smart Contracts Specialization		-		1 month to complete at 10 hours a week
+
+PyTorch Ultimate 2024 - From Basics to Cutting-Edge Specialization		-		1 month to complete at 10 hours a week
+
+Microsoft Azure Developer Associate (AZ-204) Exam Prep Professional Certificate		-		2 months to complete at 10 hours a week
+
+Java SE 17 Developer (1Z0-829) Specialization		-		2 weeks to complete at 10 hours a week
+
+Master Java Web Services and REST API with Spring Boot		-		2 weeks to complete at 10 hours a week
+
+Spring MVC With Spring Boot (All Modules) and Project		-		1 week to complete at 10 hours a week
+
+Zero to Hero: Master Java SpringBoot & JPA with Projects		-		2 weeks to complete at 10 hours a week
+
+Become a Professional React Developer Specialization		-		2 months to complete at 10 hours a week
+
+Django (Python) Web Framework - The Comprehensive Guide		-		2 weeks to complete at 10 hours a week
+
+Langchain and Langgraph Specialization						-		4 weeks to complete at 10 hours a week
+
+Spring Framework Master Class: Java Spring - The Modern Way		-		2 weeks to complete at 10 hours a week
+
+Spring Boot Microservices with Spring Cloud!					-		4 weeks to complete at 10 hours a week
+
+
+Foundations of Data Structures and Algorithms Specialization		-		6 months to complete at 10 hours a week
+
+The Complete Quantum Computing Course for Beginners Specialization		-		4 weeks to complete at 10 hours a week
+
+AI for Telecommunications Specialization		-		4 weeks to complete at 10 hours a week
+
+Hands-on Internet of Things Specialization		-		2 months to complete at 10 hours a week
+
+Internet of Things and AI Cloud Specialization		-		2 months to complete at 10 hours a week
+
+IoT Systems and Industrial Applications with Design Thinking Specialization		-		4 weeks to complete at 10 hours a week
+
+-------------------------------------------------------------
+
+
+Introduction to DevOps												9 hours		DONE
+
+Introduction to Cloud Computing										12 hours	DONE
+
+Introduction to Agile Development and Scrum							11 hours	DONE
+
+Introduction to Software Engineering								14 hours	DONE
+
+Getting Started with Git and GitHub									10 hours
+
+Hands-on Introduction to Linux Commands and Shell Scripting			14 hours
+
+Python for Data Science, AI & Development							25 hours
+
+Developing AI Applications with Python and Flask					11 hours
+
+Introduction to Containers w/ Docker, Kubernetes & OpenShift		17 hours
+
+Application Development using Microservices and Serverless			14 hours
+
+Introduction to Test and Behavior Driven Development				19 hours
+
+Continuous Integration and Continuous Delivery (CI/CD)				14 hours
+
+Application Security for Developers and DevOps Professionals		17 hours
+
+Monitoring and Observability for Development and DevOps				16 hours
+
+DevOps Capstone Project												18 hours
+
+
+
+
+
+
+
